@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="About Summit Pest Control — locally owned pest control in the Hudson Valley, NY. Based in Clinton Corners. Call 845-853-3505." />
+  <meta name="description" content="Summit Pest Control is owned and run by Christian Jackowski in Clinton Corners, NY. Call 845-853-3505." />
   <title>About Us | Summit Pest Control</title>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -123,12 +123,14 @@
     <a href="index.html" class="nav-logo">
       <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
     </a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="seasons.html">Seasons</a></li>
       <li><a href="about.html" class="active">About</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
@@ -147,44 +149,43 @@
     <div class="container">
 
       <h2>Who We Are</h2>
-      <p>Summit Pest Control is a locally owned and operated pest control company based in Clinton Corners, New York. We serve homeowners and businesses throughout the Hudson Valley with professional, reliable, and effective pest management.</p>
-      <p>We are not a national franchise. We are your neighbors, and we take genuine pride in the work we do for this community.</p>
+      <p>Summit Pest Control is owned and run by Christian Jackowski. We are based in Clinton Corners, New York, and we work for homeowners and businesses across the Hudson Valley and for buildings in New York City.</p>
+      <p>We are not a franchise. When you have a question, you talk directly to Christian.</p>
 
       <div class="divider"></div>
 
-      <h2>Our Mission</h2>
-      <p>Our mission is to provide dependable pest control to every customer we serve. That means arriving on time, performing thorough work, and standing behind the results. When pests return between scheduled treatments, so do we — at no additional charge.</p>
-      <p>We use products that are proven effective and applied responsibly — with your family, pets, and the surrounding environment always in mind.</p>
+      <h2>What You Can Expect</h2>
+      <p>We show up when we say we will, look the place over, and tell you what we found. If you are on an active service plan and a pest your plan covers comes back between visits, we come back at no extra charge.</p>
+      <p>Products are applied according to the label, and we go over any precautions with you before we start.</p>
 
       <div class="divider"></div>
 
-      <h2>Why Local Matters</h2>
-      <p>When you hire a national pest control chain, you receive a technician following a script. When you hire Summit, you work with someone who knows the Hudson Valley — the climate, the landscape, and the specific pest pressures that affect homes and properties in this region.</p>
-      <p>We are also reachable when you need us. No hold queues, no automated systems — just a direct conversation with someone who knows your property.</p>
+      <h2>Why Local Helps</h2>
+      <p>We know the wooded lots, the old houses and the wet springs around here, and what each season brings with it. You also get the owner on the phone instead of a call center.</p>
 
       <div class="divider"></div>
 
-      <h2>Our Values</h2>
+      <h2>What We Care About</h2>
       <div class="values-grid">
         <div class="value-card">
           <div class="value-num">01</div>
-          <h3>Integrity</h3>
-          <p>Honest assessments and fair pricing. We will never recommend a service you do not need.</p>
+          <h3>Being Honest</h3>
+          <p>We tell you what we see and charge a fair price. If you do not need a service, we say so.</p>
         </div>
         <div class="value-card">
           <div class="value-num">02</div>
-          <h3>Community</h3>
-          <p>We live here too. We are invested in keeping Hudson Valley homes and families safe and comfortable.</p>
+          <h3>Our Neighbors</h3>
+          <p>We live here too. A lot of our customers are our neighbors.</p>
         </div>
         <div class="value-card">
           <div class="value-num">03</div>
-          <h3>Responsibility</h3>
-          <p>Treatments that are effective against pests and thoughtful about the safety of your home environment.</p>
+          <h3>Being Careful</h3>
+          <p>We treat where it is needed, follow the label, and explain what we used.</p>
         </div>
         <div class="value-card">
           <div class="value-num">04</div>
-          <h3>Quality</h3>
-          <p>We do not cut corners. Every job receives our full attention from initial inspection through follow-up.</p>
+          <h3>Doing It Right</h3>
+          <p>We take the time to do it properly, from the first look through the follow-up.</p>
         </div>
       </div>
 
@@ -193,8 +194,8 @@
 
   <!-- CTA -->
   <div class="cta-bar">
-    <h2>Let Us Protect Your Property</h2>
-    <p>Contact us for a free inspection and quote. We are ready to help.</p>
+    <h2>Want Us to Take a Look?</h2>
+    <p>Contact us for a free inspection and quote.</p>
     <div class="cta-btns">
       <a href="contact.html" class="btn btn-primary">Request a Free Quote</a>
       <a href="tel:8458533505" class="btn btn-outline">845-853-3505</a>
@@ -202,15 +203,14 @@
   </div>
 
   <!-- FOOTER -->
-  <footer>
-    <p><strong>Summit Pest Control</strong> &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
-    <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026 &mdash; <a href="privacy.html">Privacy Policy</a> &mdash; <a href="terms.html">Terms of Service</a></p>
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
   </footer>
 
-  <script>
-    const hamburger = document.getElementById('hamburger');
-    const navLinks  = document.getElementById('nav-links');
-    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>

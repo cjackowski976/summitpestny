@@ -304,7 +304,7 @@ section { padding: 6rem 2rem; }
 /* ===== PHOTO BAND ===== */
 .photo-band {
   height: 480px;
-  background-image: url('images/truck.jpg');
+  background-image: url('images/hudson-valley-area.jpg');
   background-size: cover;
   background-position: center 60%;
   background-attachment: fixed;
@@ -748,4 +748,124 @@ footer a:hover { color: var(--white); }
   .photo-band { background-attachment: scroll; height: 360px; }
 
   .area-counties { grid-template-columns: 1fr; }
+}
+
+
+/* ===== ADDED DECEMBER 2026 ===== */
+.center-btn { text-align: center; margin-top: 2.5rem; }
+.narrow { max-width: 760px; margin-left: auto; margin-right: auto; }
+.white-bg, .commercial-strip { background: var(--white); }
+.gold, .review-stars { color: #c8951f; letter-spacing: 0.12em; }
+.contact-detail a:hover, .contact-sidebar a:hover { text-decoration: underline; }
+.section-sub a, .faq a, .legal-inner a, .area-bg p a { color: var(--green); font-weight: 500; text-decoration: underline; }
+.form-note { font-size: 0.8rem; color: var(--muted); margin-top: 0.9rem; text-align: center; }
+.body-text { color: var(--muted); line-height: 1.85; }
+.area-wide { grid-column: 1 / -1; }
+.area-counties.three { grid-template-columns: repeat(3, 1fr); margin-top: 0; }
+.page-btns { position: relative; margin-top: 2rem; }
+[hidden] { display: none !important; }
+
+/* Reviews */
+.reviews-bg { background: var(--off-white); }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.reviews-grid.two { grid-template-columns: repeat(2, 1fr); }
+.review-card { background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--green-light); padding: 1.8rem 1.6rem; display: flex; flex-direction: column; }
+.review-tag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green-light); margin-bottom: 0.5rem; }
+.review-stars { font-size: 1.05rem; margin-bottom: 0.8rem; }
+.review-text { font-size: 0.93rem; line-height: 1.75; color: var(--text); }
+.review-text p + p { margin-top: 0.8rem; }
+.review-text.clamped { max-height: 12.25em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
+.review-more { align-self: flex-start; background: none; border: none; padding: 0.7rem 0; color: var(--green); font: 600 0.85rem 'Inter', sans-serif; text-decoration: underline; cursor: pointer; }
+.review-by { all: unset; display: block; margin-top: auto; padding-top: 1.2rem; }
+.review-by strong { display: block; color: var(--green); font-size: 0.95rem; }
+.review-by span { color: var(--muted); font-size: 0.8rem; }
+
+/* Cards and steps */
+.two-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.link-card, .plan-card, .step { background: var(--off-white); border: 1px solid var(--border); padding: 2rem; }
+.plans-bg .plan-card, .two-cards .link-card { background: var(--white); }
+.commercial-strip .link-card { background: var(--off-white); transition: border-color 0.2s; }
+a.link-card:hover { border-color: var(--green-light); }
+.link-card h3, .plan-card h3, .step h3 { color: var(--green); font-size: 1.2rem; margin-bottom: 0.6rem; }
+.link-card p, .step p { color: var(--muted); font-size: 0.93rem; line-height: 1.75; }
+.card-link { display: inline-block; margin-top: 1rem; color: var(--green); font-weight: 600; font-size: 0.88rem; text-decoration: underline; }
+.plan-grid, .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.steps { margin-top: 2rem; }
+.steps.four { grid-template-columns: repeat(4, 1fr); }
+.plan-card ul { list-style: none; }
+.plan-card li { padding: 8px 0; border-bottom: 1px solid var(--light-gray); font-size: 0.92rem; }
+.plan-card li:last-child { border-bottom: none; }
+.plan-note { margin-top: 1.8rem; color: var(--muted); font-size: 0.93rem; line-height: 1.8; }
+.plan-note strong { color: var(--green); }
+
+/* Green strip */
+.season-strip { background: var(--green-mid); padding: 3rem 2rem; }
+.season-strip-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.season-strip h2 { color: var(--white); font-size: 1.7rem; margin-bottom: 0.4rem; }
+.season-strip p { color: rgba(255,255,255,0.82); }
+.season-strip .btn { flex-shrink: 0; }
+
+/* FAQ */
+.faq-bg { background: var(--off-white); }
+.faq { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
+.faq summary { font-weight: 600; color: var(--green); cursor: pointer; }
+.faq p { margin-top: 0.7rem; color: var(--muted); font-size: 0.95rem; line-height: 1.8; }
+
+/* Manhattan */
+#manhattan, #walkthrough, #plans { scroll-margin-top: 76px; }
+.manhattan-bg { background: var(--green); }
+.light-label { color: rgba(255,255,255,0.6); }
+.manhattan-bg .section-sub { color: rgba(255,255,255,0.82); }
+.man-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.man-list { list-style: none; }
+.man-list li { color: var(--white); padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.18); }
+.law-box { background: var(--off-white); padding: 2rem; }
+.law-box h3 { color: var(--green); margin-bottom: 0.8rem; }
+.law-box p { color: var(--muted); font-size: 0.93rem; line-height: 1.75; margin-bottom: 0.8rem; }
+.law-box a { color: var(--green); font-weight: 600; text-decoration: underline; }
+.boxed-form { background: var(--white); border: 1px solid var(--border); padding: 2.5rem; }
+.form-gap { margin-top: 4rem; }
+
+/* Seasons */
+.season-wrap { max-width: 900px; }
+.season-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.season-tab { --c: var(--green); background: var(--light-gray); border: 1px solid var(--border); border-top: 4px solid var(--c); padding: 1rem 0.4rem; font: 600 0.95rem 'Inter', sans-serif; color: var(--text); cursor: pointer; }
+.season-tab[aria-selected="true"] { background: var(--white); color: var(--green); border-bottom-color: var(--white); }
+.season-tab:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.season-panel { --c: var(--green); background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--c); padding: 2.5rem; margin-top: 6px; }
+.winter { --c: #5d86a0 !important; } .spring { --c: #8fae5d !important; } .summer { --c: #d3a02f !important; } .fall { --c: #b8612f !important; }
+.season-panel h2 { color: var(--green); font-size: 1.9rem; margin-bottom: 0.6rem; }
+.season-lead { color: var(--muted); line-height: 1.8; margin-bottom: 1.8rem; }
+.season-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-bottom: 2rem; }
+.season-cols h3 { font-size: 1.05rem; color: var(--green); margin-bottom: 0.5rem; }
+.season-cols ul { list-style: none; }
+.season-cols li { padding: 8px 0; border-bottom: 1px solid var(--light-gray); font-size: 0.93rem; }
+
+/* Easier to read on green */
+.page-hero p, .cta-bar p, .contact-info > p, .section-sub.light, .why-card p { color: rgba(255,255,255,0.8) !important; }
+.contact-detail strong { color: rgba(255,255,255,0.6); }
+.hero p { color: rgba(255,255,255,0.82); }
+.hero .hero-eyebrow { font-size: 0.85rem; margin-bottom: 1.5rem; }
+
+/* Footer */
+.site-footer { color: rgba(255,255,255,0.6); }
+.site-footer p { margin-top: 6px; }
+.site-footer a { color: rgba(255,255,255,0.75); }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.6rem; padding: 0.7rem 0; }
+
+@media (max-width: 1140px) {
+  .hamburger { display: flex; }
+  .nav-links { display: none; position: absolute; top: 76px; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 1.5rem 2rem; gap: 1.4rem; border-bottom: 1px solid var(--border); box-shadow: 0 8px 20px rgba(0,0,0,0.08); align-items: flex-start; }
+  .nav-links.open { display: flex; }
+}
+@media (max-width: 900px) {
+  .reviews-grid, .reviews-grid.two, .two-cards, .plan-grid, .steps, .steps.four, .man-grid { grid-template-columns: 1fr; }
+  .season-strip-inner { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 768px) {
+  .area-counties.three { grid-template-columns: 1fr 1fr; }
+  .season-cols { grid-template-columns: 1fr; gap: 1.5rem; }
+  .season-panel, .boxed-form { padding: 1.6rem 1.3rem; }
+  .season-tab { font-size: 0.85rem; }
+  .about-strip .about-text { padding: 2rem 0 !important; }
 }

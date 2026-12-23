@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="What pests are active in the Hudson Valley in winter, spring, summer and fall, and what Summit Pest Control does about them." />
+  <title>Pests by Season | Summit Pest Control</title>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://summitpestny.com/seasons.html" />
+  <meta property="og:title" content="Pests by Season | Summit Pest Control" />
+  <meta property="og:description" content="What pests are active in the Hudson Valley in winter, spring, summer and fall, and what Summit Pest Control does about them." />
+  <meta property="og:image" content="https://summitpestny.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="seasons.html" class="active">Seasons</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero"><div class="page-hero-bg" style="background-image:url('images/hudson-valley.jpg');"></div>
+    <h1>Pest Control in Every Season</h1>
+    <p>Something is always active around here, so we work all year.</p>
+  </div>
+
+  <section>
+    <div class="container season-wrap">
+      <div class="season-tabs" role="tablist" aria-label="Seasons"><button type="button" role="tab" id="tab-winter" aria-controls="winter" class="season-tab winter">Winter</button><button type="button" role="tab" id="tab-spring" aria-controls="spring" class="season-tab spring">Spring</button><button type="button" role="tab" id="tab-summer" aria-controls="summer" class="season-tab summer">Summer</button><button type="button" role="tab" id="tab-fall" aria-controls="fall" class="season-tab fall">Fall</button></div>
+      <div class="season-panel winter" id="winter" role="tabpanel" aria-labelledby="tab-winter">
+        <h2>Winter</h2>
+        <p class="season-lead">Mice and rats come inside for heat and food. You may also see spiders, or stink bugs that moved in during the fall.</p>
+        <div class="season-cols"><div><h3>What is active</h3><ul><li>Mice</li><li>Rats</li><li>Spiders</li><li>Stink bugs indoors</li></ul></div><div><h3>What we do</h3><ul><li>Inspect the house from basement to attic</li><li>Find the gaps they are using</li><li>Set traps and bait stations</li><li>Come back and check for new activity</li></ul></div></div>
+        <a href="contact.html" class="btn btn-dark">Request a Free Quote</a>
+      </div>
+      <div class="season-panel spring" id="spring" role="tabpanel" aria-labelledby="tab-spring">
+        <h2>Spring</h2>
+        <p class="season-lead">Ants start showing up in kitchens, wasps start building, and ticks are out as soon as it warms up.</p>
+        <div class="season-cols"><div><h3>What is active</h3><ul><li>Ants</li><li>Carpenter ants</li><li>Wasps starting nests</li><li>Ticks</li></ul></div><div><h3>What we do</h3><ul><li>Do the first general treatment of the year</li><li>Treat ant trails and entry points</li><li>Knock down early wasp nests</li><li>Start tick and mosquito service</li></ul></div></div>
+        <a href="contact.html" class="btn btn-dark">Request a Free Quote</a>
+      </div>
+      <div class="season-panel summer" id="summer" role="tabpanel" aria-labelledby="tab-summer">
+        <h2>Summer</h2>
+        <p class="season-lead">This is the busy season. Mosquitoes, ticks, wasps, hornets and ants are all active at once.</p>
+        <div class="season-cols"><div><h3>What is active</h3><ul><li>Mosquitoes</li><li>Ticks</li><li>Wasps and hornets</li><li>Ants</li></ul></div><div><h3>What we do</h3><ul><li>Treat yard edges, tall grass and shade</li><li>Remove wasp and hornet nests</li><li>Keep up general pest service</li><li>Do one-time treatments before an event</li></ul></div></div>
+        <a href="contact.html" class="btn btn-dark">Request a Free Quote</a>
+      </div>
+      <div class="season-panel fall" id="fall" role="tabpanel" aria-labelledby="tab-fall">
+        <h2>Fall</h2>
+        <p class="season-lead">As it cools off, stink bugs, boxelder bugs and spiders look for a way in. Mice start moving in too, and ticks are still active.</p>
+        <div class="season-cols"><div><h3>What is active</h3><ul><li>Stink bugs</li><li>Boxelder bugs</li><li>Mice moving in</li><li>Ticks</li></ul></div><div><h3>What we do</h3><ul><li>Treat the outside of the house</li><li>Check for gaps before the cold</li><li>Put out rodent stations</li><li>Keep treating for ticks</li></ul></div></div>
+        <a href="contact.html" class="btn btn-dark">Request a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

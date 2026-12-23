@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Check that a Summit Pest Control rep is really with us. Call the owner at 845-853-3505." />
+  <title>Did We Knock on Your Door? | Summit Pest Control</title>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://summitpestny.com/at-your-door.html" />
+  <meta property="og:title" content="Did We Knock on Your Door? | Summit Pest Control" />
+  <meta property="og:description" content="Check that a Summit Pest Control rep is really with us. Call the owner at 845-853-3505." />
+  <meta property="og:image" content="https://summitpestny.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="seasons.html">Seasons</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero"><div class="page-hero-bg" style="background-image:url('images/hudson-valley.jpg');"></div>
+    <h1>Did We Knock on Your Door?</h1>
+    <p>Call the owner to confirm our rep is with us.</p>
+    <div class="hero-btns page-btns"><a href="tel:8458533505" class="btn btn-primary">Call 845-853-3505</a></div>
+  </div>
+
+  <section>
+    <div class="container narrow">
+      <h2 class="section-title">Who We Are</h2>
+      <p class="body-text">Summit Pest Control is a local company in Clinton Corners, owned by Christian Jackowski. Our reps go door to door in the neighborhoods we service. If you want to check on the person at your door, call Christian before you sign anything.</p>
+      <!-- REP NAMES AND PHOTOS: add each rep here, then remove "hidden" -->
+      <div class="rep-grid" hidden></div>
+    </div>
+  </section>
+
+  <section class="white-bg">
+    <div class="container">
+      <h2 class="section-title">What Happens After You Sign Up</h2>
+      <div class="steps">
+        <div class="step"><h3>We set the first visit</h3><p>We agree on a day and tell you how to get ready.</p></div>
+        <div class="step"><h3>We inspect and treat</h3><p>We look the place over, treat for the pests in your plan, and go over any precautions.</p></div>
+        <div class="step"><h3>We keep coming back</h3><p>If you are on an active service plan and a pest your plan covers comes back between visits, we come back at no extra charge.</p></div>
+      </div>
+      <p class="plan-note"><strong>Changed your mind?</strong> New York gives customers three business days to cancel a door-to-door sale. We explain how when you sign.</p>
+      <div class="center-btn"><a href="services.html#plans" class="btn btn-dark">See What Is Covered</a></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS: update the count in site.js -->
+  <section class="reviews-bg">
+    <div class="container">
+      <div class="section-label">Reviews</div>
+      <h2 class="section-title">What Our Neighbors Say</h2>
+      <p class="section-sub"><span class="gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 stars from <span class="review-count">27</span> Google reviews</p>
+      <div class="reviews-grid two">
+        <article class="review-card">
+          <div class="review-tag">Hornets nest, same evening</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Christian was quick to return our call and squeezed us in that same evening for a large hornets nest. He is knowledgeable and took care of it quickly and efficiently. He also inspected the exterior of our home to make sure there were no other issues. He was honest and we appreciated that he didn’t try to sell services that weren’t warranted after completing the inspection.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Dalton Frevele</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Same-day return visits</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Excellent pest control company! They come on a set schedule but twice when I’ve noticed some activity, they were there same day to treat the problem. We have noticed a huge reduction in the pest issues we were having. Highly recommend.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Saje Dyer</strong><span>Google review</span></footer>
+        </article>
+      </div>
+      <div class="center-btn"><a href="https://www.google.com/maps/search/?api=1&amp;query=Summit%20Pest%20Control&amp;query_place_id=ChIJT3OWOOWxp6UR2nGOqkNvWM4" target="_blank" rel="noopener" class="btn btn-dark">Read All Reviews on Google</a></div>
+    </div>
+  </section>
+
+  <div class="season-strip"><div class="season-strip-inner"><div><h2>Want a quote first?</h2><p>Inspections and quotes are free.</p></div><a href="contact.html" class="btn btn-primary">Request a Free Quote</a></div></div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

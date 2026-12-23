@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Contact Summit Pest Control — free pest control quotes for the Hudson Valley, NY. Call 845-853-3505 or fill out our form." />
+  <meta name="description" content="Get a free quote from Summit Pest Control for the Hudson Valley and New York City. Call 845-853-3505 or fill out our form." />
   <title>Contact | Summit Pest Control</title>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -119,12 +119,14 @@
     <a href="index.html" class="nav-logo">
       <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
     </a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="seasons.html">Seasons</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html" class="active">Contact</a></li>
       <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
@@ -135,7 +137,7 @@
   <div class="page-hero">
     <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1549517045-bc93de075e53?w=1600&q=80&fit=crop');"></div>
     <h1>Contact Us</h1>
-    <p>Free inspections and quotes — flexible scheduling throughout the week</p>
+    <p>Free inspections and quotes</p>
   </div>
 
   <!-- CONTACT PAGE -->
@@ -144,15 +146,15 @@
 
       <div class="contact-sidebar">
         <h2>Get In Touch</h2>
-        <p>Have a pest concern or want to learn about your options? We are happy to help — no pressure, no obligation.</p>
+        <p>Have a pest concern or want to learn about your options? Call or send the form. There is no obligation.</p>
 
         <div class="info-card">
           <strong>Phone</strong>
-          <span>845-853-3505</span>
+          <span><a href="tel:8458533505">845-853-3505</a></span>
         </div>
         <div class="info-card">
           <strong>Email</strong>
-          <span>cjackowski@summitpestny.com</span>
+          <span><a href="mailto:cjackowski@summitpestny.com">cjackowski@summitpestny.com</a></span>
         </div>
         <div class="info-card">
           <strong>Address</strong>
@@ -160,11 +162,11 @@
         </div>
         <div class="info-card">
           <strong>Hours</strong>
-          <span>Monday – Friday: 7:00am – 6:00pm<br>Saturday: 8:00am – 2:00pm<br>Sunday: Closed</span>
+          <span>Monday to Friday: 7:00am to 6:00pm<br>Saturday: 8:00am to 2:00pm<br>Sunday: Closed</span>
         </div>
         <div class="info-card">
           <strong>Service Area</strong>
-          <span>Hudson Valley, New York<br>Dutchess, Ulster, Columbia, Putnam,<br>Orange &amp; Greene Counties</span>
+          <span>Hudson Valley, New York<br>Dutchess, Ulster, Columbia, Putnam,<br>Orange and Greene Counties<br>New York City (commercial and residential buildings)</span>
         </div>
       </div>
 
@@ -173,7 +175,7 @@
         <p>Fill out the form below and we will respond within 24 hours.</p>
 
         <div class="success-msg" id="success-msg">
-          Thank you — we received your request and will be in touch within 24 hours.
+          Thank you. We received your request and will be in touch within 24 hours.
         </div>
 
         <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST">
@@ -205,8 +207,8 @@
             <label>Property Type</label>
             <select name="property_type" required>
               <option value="" disabled selected>Select type...</option>
-              <option>Residential — Single Family Home</option>
-              <option>Residential — Multi-Family</option>
+              <option>Single Family Home</option>
+              <option>Multi-Family Home</option>
               <option>Commercial Property</option>
               <option>Rental Property</option>
               <option>Other</option>
@@ -219,8 +221,10 @@
               <option>General Pest Control</option>
               <option>Tick &amp; Mosquito Bundle</option>
               <option>Rodent Control</option>
+                <option>Commercial Building</option>
+                <option>New York City Building</option>
               <option>Multiple Services</option>
-              <option>Not Sure — Need an Inspection</option>
+              <option>Not Sure, Need an Inspection</option>
             </select>
           </div>
           <div class="form-group">
@@ -228,23 +232,48 @@
             <textarea name="message" placeholder="Describe the issue you are experiencing or any questions you have..."></textarea>
           </div>
           <button type="submit" class="form-submit">Submit Request</button>
+            <p class="form-note">Submitting this form is a request for a quote, not a service agreement.</p>
         </form>
       </div>
 
     </div>
   </section>
 
+  <!-- REVIEWS: update the count in site.js -->
+  <section class="reviews-bg">
+    <div class="container">
+      <div class="section-label">Reviews</div>
+      <h2 class="section-title">What Our Neighbors Say</h2>
+      <p class="section-sub"><span class="gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 stars from <span class="review-count">27</span> Google reviews</p>
+      <div class="reviews-grid two">
+        <article class="review-card">
+          <div class="review-tag">Paper wasps</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Christian came out within 24 hours of my calling to address a paper wasp issue we were having. Within 5 minutes of walking the property and identifying the issue areas, he geared up and got right to it. Great experience, young and hardworking owner. Will be calling again!</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>ORSI COMPANY</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Hornets nest, same day</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Christian provided excellent service the moment that I hired him. He removed a huge hornets nest same-day and treated the rest of my home. Highly recommend.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Daniel Di Dio, RA</strong><span>Google review</span></footer>
+        </article>
+      </div>
+      <div class="center-btn"><a href="https://www.google.com/maps/search/?api=1&amp;query=Summit%20Pest%20Control&amp;query_place_id=ChIJT3OWOOWxp6UR2nGOqkNvWM4" target="_blank" rel="noopener" class="btn btn-dark">Read All Reviews on Google</a></div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
-  <footer>
-    <p><strong>Summit Pest Control</strong> &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
-    <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026 &mdash; <a href="privacy.html">Privacy Policy</a> &mdash; <a href="terms.html">Terms of Service</a></p>
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
   </footer>
 
-  <script>
-    const hamburger = document.getElementById('hamburger');
-    const navLinks  = document.getElementById('nav-links');
-    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>

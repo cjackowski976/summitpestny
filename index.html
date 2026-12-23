@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Summit Pest Control — Local pest control in the Hudson Valley. Expert pest, tick, mosquito, and rodent control. Call 845-853-3505." />
+  <meta name="description" content="Local pest, tick, mosquito and rodent control in the Hudson Valley, plus building service in New York City. Talk to the owner. Call 845-853-3505." />
   <title>Summit Pest Control | Hudson Valley, NY</title>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://summitpestny.com/" />
   <meta property="og:title" content="Summit Pest Control | Hudson Valley, NY" />
-  <meta property="og:description" content="Premier pest, tick, mosquito, and rodent control in the Hudson Valley. Locally owned. Call 845-853-3505." />
+  <meta property="og:description" content="Locally owned pest, tick, mosquito and rodent control in the Hudson Valley and New York City. Call 845-853-3505." />
   <meta property="og:image" content="https://summitpestny.com/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <meta name="google-site-verification" content="us0Dy8vO8ZDx8EWwNXMGFVhIiITzk9P9Jp2uHN3XEBw" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "additionalType": "https://en.wikipedia.org/wiki/Pest_control", "name": "Summit Pest Control", "url": "https://summitpestny.com/", "telephone": "+1-845-853-3505", "email": "cjackowski@summitpestny.com", "image": "https://summitpestny.com/images/logo.png", "address": {"@type": "PostalAddress", "streetAddress": "2325 Salt Point Turnpike", "addressLocality": "Clinton Corners", "addressRegion": "NY", "postalCode": "12514", "addressCountry": "US"}, "areaServed": ["Dutchess County, NY", "Ulster County, NY", "Columbia County, NY", "Putnam County, NY", "Orange County, NY", "Greene County, NY", "New York City"]}</script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
   <script>
@@ -41,12 +42,14 @@
     <a href="index.html" class="nav-logo">
       <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
     </a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="seasons.html">Seasons</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
@@ -57,9 +60,9 @@
   <section class="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
-      <p class="hero-eyebrow">Hudson Valley, New York</p>
+      <p class="hero-eyebrow">Hudson Valley and New York City</p>
       <h1>Your Property,<br>Expertly Protected.</h1>
-      <p>Professional pest management for homes and businesses throughout the Hudson Valley. Thorough, reliable, and discreet.</p>
+      <p>Talk to the owner, not a call center. We take care of homes and buildings, with same-day service when available.</p>
       <div class="hero-btns">
         <a href="contact.html" class="btn btn-primary">Request a Free Quote</a>
         <a href="services.html" class="btn btn-outline">Our Services</a>
@@ -72,16 +75,16 @@
     <div class="trust-item">Licensed &amp; Insured</div>
     <div class="trust-item">Locally Owned</div>
     <div class="trust-item">Flexible Scheduling</div>
-    <div class="trust-item">Eco-Friendly Options</div>
-    <div class="trust-item">Satisfaction Guaranteed</div>
+    <div class="trust-item">Targeted Treatments</div>
+    <div class="trust-item">Free Re-Service Between Visits</div>
   </div>
 
   <!-- SERVICES -->
   <section class="services-bg">
     <div class="container">
       <div class="section-label">Services</div>
-      <h2 class="section-title">Comprehensive Pest Management</h2>
-      <p class="section-sub">Targeted solutions for the pest pressures that affect Hudson Valley properties — applied with precision and care.</p>
+      <h2 class="section-title">What We Take Care Of</h2>
+      <p class="section-sub">We treat for the pests that show up around here, and we look over your property before we recommend anything.</p>
 
       <div class="services-grid">
         <a href="services.html#general" class="service-card">
@@ -91,7 +94,7 @@
           <div class="service-card-body">
             <div class="service-num">01</div>
             <h3>General Pest Control</h3>
-            <p>Ants, spiders, wasps, stink bugs, and more — interior and exterior treatments tailored to your property.</p>
+            <p>Ants, spiders, wasps, stink bugs and more. We treat inside and out based on what we find at your place.</p>
           </div>
         </a>
         <a href="services.html#tick-mosquito" class="service-card">
@@ -101,7 +104,7 @@
           <div class="service-card-body">
             <div class="service-num">02</div>
             <h3>Tick &amp; Mosquito Bundle</h3>
-            <p>One seasonal program that eliminates both threats — protecting your yard from ticks and mosquitoes all season long.</p>
+            <p>One seasonal program that helps reduce ticks and mosquitoes in your yard.</p>
           </div>
         </a>
         <a href="services.html#rodents" class="service-card">
@@ -111,19 +114,102 @@
           <div class="service-card-body">
             <div class="service-num">03</div>
             <h3>Rodent Control</h3>
-            <p>Inspection, exclusion, trapping, and ongoing monitoring to keep rodents out for good.</p>
+            <p>We find how they get in, set traps and bait stations, and keep checking for new activity.</p>
           </div>
         </a>
       </div>
     </div>
   </section>
 
+  <!-- COMMERCIAL AND MANHATTAN -->
+  <section class="commercial-strip">
+    <div class="container">
+      <div class="section-label">Buildings</div>
+      <h2 class="section-title">Commercial and Manhattan Buildings</h2>
+      <p class="section-sub">Property managers, owners and supers deal directly with Christian, the owner.</p>
+      <div class="two-cards">
+        <a href="commercial.html" class="link-card">
+          <h3>Hudson Valley Commercial</h3>
+          <p>Apartment complexes, offices, warehouses and shops, on a set schedule with a written quote.</p>
+          <span class="card-link">See commercial service</span>
+        </a>
+        <a href="commercial.html#manhattan" class="link-card">
+          <h3>Manhattan Buildings</h3>
+          <p>Co-ops, condos and rental buildings. Common areas, basements, trash rooms and individual units.</p>
+          <span class="card-link">See Manhattan service</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS: update the count in site.js -->
+  <section class="reviews-bg">
+    <div class="container">
+      <div class="section-label">Reviews</div>
+      <h2 class="section-title">What Our Neighbors Say</h2>
+      <p class="section-sub"><span class="gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 stars from <span class="review-count">27</span> Google reviews</p>
+      <div class="reviews-grid ">
+        <article class="review-card">
+          <div class="review-tag">Came on his day off</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Christian showed up for us within an hour of us calling in a panic earlier today, on his day off. He was incredibly thorough and reassuring to our family. Would recommend him in a heartbeat. -Julie and Samantha</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>S S</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Hornets nest, same evening</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Christian was quick to return our call and squeezed us in that same evening for a large hornets nest. He is knowledgeable and took care of it quickly and efficiently. He also inspected the exterior of our home to make sure there were no other issues. He was honest and we appreciated that he didn’t try to sell services that weren’t warranted after completing the inspection.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Dalton Frevele</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Switched to Summit</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>I am very happy I moved my service to Summit. Christian and Adam are very responsive to all my pest control needs. They address all your questions and come up with solutions to try, Christian even sprayed our garbage pails to help keep the flies away without being asked to do so. On top of great service they are really personable and friendly. Highly recommended.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Vera Garrett</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Same-day return visits</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Excellent pest control company! They come on a set schedule but twice when I’ve noticed some activity, they were there same day to treat the problem. We have noticed a huge reduction in the pest issues we were having. Highly recommend.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Saje Dyer</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Rodent concerns</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>Christian and his crew did a great job of pointing out areas of concern for rodents and other issues on our property. His price is also very competitive!</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Jimmy Dee</strong><span>Google review</span></footer>
+        </article>
+        <article class="review-card">
+          <div class="review-tag">Rain after a treatment</div>
+          <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-text"><p>I’m a new customer to Summit, and they already have my complete admiration.</p><p>From the very beginning, Christian took the time to come to our home, explain their pricing, walk us through how their system works, and make sure we knew exactly what to expect.</p><p>When their technician came out to spray the exterior of our home, we unexpectedly got a freak rain shower shortly afterward. Without hesitation, they came back the very next day to reapply the treatment and make sure our home and family were properly taken care of. That level of service really stood out to me.</p><p>Christian was also just here today to help us tackle our annual ant problem, and once again, the experience was wonderful.</p><p>Christian and his entire team are professional, dependable, responsive, and genuinely seem to care about the people they serve. Their pricing is great, their service is reliable, and they stand behind their work.</p><p>As a brand-new customer, I couldn’t be happier with my decision to use Summit. They’ve absolutely earned our business and my recommendation.</p></blockquote>
+          <button type="button" class="review-more" hidden>Read more</button>
+          <footer class="review-by"><strong>Kayleigh Fish</strong><span>Google review</span></footer>
+        </article>
+      </div>
+      <div class="center-btn"><a href="https://www.google.com/maps/search/?api=1&amp;query=Summit%20Pest%20Control&amp;query_place_id=ChIJT3OWOOWxp6UR2nGOqkNvWM4" target="_blank" rel="noopener" class="btn btn-dark">Read All Reviews on Google</a></div>
+    </div>
+  </section>
+
+  <!-- SEASONS STRIP -->
+  <div class="season-strip">
+    <div class="season-strip-inner">
+      <div><h2>We work year-round</h2><p>Mice in winter, ants in spring, mosquitoes in summer, stink bugs in fall. See what to watch for right now.</p></div>
+      <a href="seasons.html" class="btn btn-primary">See the Seasons</a>
+    </div>
+  </div>
+
   <!-- PHOTO BAND -->
   <div class="photo-band">
     <div class="photo-band-overlay">
       <div>
-        <h2>Protecting What Matters Most</h2>
-        <p>From seasonal mosquito and tick programs to year-round rodent exclusion, we keep your home and family safe.</p>
+        <h2>We Live Here Too</h2>
+        <p>Based in Clinton Corners and working all over the Hudson Valley.</p>
       </div>
     </div>
   </div>
@@ -132,29 +218,29 @@
   <section class="why-bg">
     <div class="container">
       <div class="section-label" style="color:rgba(255,255,255,0.35)">Why Summit</div>
-      <h2 class="section-title light">The Standard We Hold Ourselves To</h2>
-      <p class="section-sub light">We are a locally owned company. Every property we service receives our full attention — no shortcuts, no national call centers.</p>
+      <h2 class="section-title light">How We Work</h2>
+      <p class="section-sub light">We are a locally owned company. When you call, you get Christian.</p>
 
       <div class="why-grid">
         <div class="why-card">
           <div class="num">01</div>
           <h3>Local Knowledge</h3>
-          <p>We understand the pest pressures specific to the Hudson Valley — the seasons, the terrain, the properties.</p>
+          <p>We know what shows up in Hudson Valley homes and when, from wooded lots to old farmhouses.</p>
         </div>
         <div class="why-card">
           <div class="num">02</div>
-          <h3>Transparent Pricing</h3>
-          <p>Clear quotes before any work begins. No hidden fees, no surprises on your invoice.</p>
+          <h3>Clear Pricing</h3>
+          <p>You get a clear quote before any work starts. No hidden fees.</p>
         </div>
         <div class="why-card">
           <div class="num">03</div>
-          <h3>Responsible Treatments</h3>
-          <p>Effective products applied thoughtfully — safe for your family, pets, and the surrounding environment.</p>
+          <h3>Careful Treatments</h3>
+          <p>Products are applied according to the label. We tell you about any precautions, such as staying off treated areas until they are dry.</p>
         </div>
         <div class="why-card">
           <div class="num">04</div>
-          <h3>Guaranteed Work</h3>
-          <p>If pests return between scheduled visits, we return as well — at no additional cost.</p>
+          <h3>Free Re-Service</h3>
+          <p>If you are on an active service plan and a pest your plan covers comes back between visits, we come back at no extra charge.</p>
         </div>
       </div>
     </div>
@@ -171,12 +257,12 @@
         />
         <div class="about-text" style="padding:3rem 4rem 3rem 2rem;">
           <div class="section-label">About Us</div>
-          <h2 class="section-title">Built on Trust,<br>Rooted in Community</h2>
-          <p>Summit Pest Control is a locally owned pest control company based in Clinton Corners, New York. We serve homeowners and businesses throughout the Hudson Valley with professional, discreet, and effective pest management.</p>
-          <p>We are not a franchise. We are your neighbors, genuinely invested in the safety and comfort of this community.</p>
+          <h2 class="section-title">Owned and Run<br>by Christian Jackowski</h2>
+          <p>Summit Pest Control is a local company based in Clinton Corners, New York. We work for homeowners and businesses across the Hudson Valley and for buildings in New York City.</p>
+          <p>We are not a franchise. Christian owns the company, and customers talk directly to him.</p>
           <ul class="about-list">
             <li>Licensed and fully insured</li>
-            <li>Serving the greater Hudson Valley</li>
+            <li>Hudson Valley and New York City</li>
             <li>Residential and commercial services</li>
             <li>Flexible scheduling available</li>
             <li>Free inspections and estimates</li>
@@ -193,8 +279,8 @@
       <div class="area-inner">
         <div>
           <div class="section-label">Coverage</div>
-          <h2 class="section-title">Serving the Hudson Valley</h2>
-          <p style="color:var(--muted);font-weight:300;line-height:1.8;margin-bottom:2rem;">We proudly serve homeowners and businesses across the Hudson Valley region. Based in Clinton Corners — positioned to reach you quickly wherever you are.</p>
+          <h2 class="section-title">Where We Work</h2>
+          <p style="color:var(--muted);font-weight:300;line-height:1.8;margin-bottom:2rem;">We are based in Clinton Corners and work in these counties, plus buildings in New York City.</p>
           <div class="area-counties">
             <div class="area-county">Dutchess County</div>
             <div class="area-county">Ulster County</div>
@@ -202,8 +288,9 @@
             <div class="area-county">Putnam County</div>
             <div class="area-county">Orange County</div>
             <div class="area-county">Greene County</div>
+            <div class="area-county area-wide">New York City (commercial and residential buildings)</div>
           </div>
-          <p style="margin-top:1rem;font-size:0.82rem;color:var(--muted);">Not sure if we serve your area? Call us at 845-853-3505.</p>
+          <p style="margin-top:1rem;font-size:0.82rem;color:var(--muted);">Not sure if we serve your area? Call us at <a href="tel:8458533505">845-853-3505</a>.</p>
         </div>
         <img
           src="images/hudson-valley-area.jpg"
@@ -221,14 +308,14 @@
         <div class="contact-info">
           <div class="section-label" style="color:rgba(255,255,255,0.35)">Contact</div>
           <h2 class="section-title light">Ready to Get Started?</h2>
-          <p>Reach out for a free inspection and quote. We respond promptly and offer flexible scheduling throughout the week.</p>
+          <p>Call or send the form for a free inspection and quote.</p>
           <div class="contact-detail">
             <strong>Phone</strong>
-            <span>845-853-3505</span>
+            <span><a href="tel:8458533505">845-853-3505</a></span>
           </div>
           <div class="contact-detail">
             <strong>Email</strong>
-            <span>cjackowski@summitpestny.com</span>
+            <span><a href="mailto:cjackowski@summitpestny.com">cjackowski@summitpestny.com</a></span>
           </div>
           <div class="contact-detail">
             <strong>Address</strong>
@@ -236,7 +323,7 @@
           </div>
           <div class="contact-detail">
             <strong>Hours</strong>
-            <span>Monday – Friday: 7:00am – 6:00pm<br>Saturday: 8:00am – 2:00pm</span>
+            <span>Monday to Friday: 7:00am to 6:00pm<br>Saturday: 8:00am to 2:00pm</span>
           </div>
         </div>
         <div class="contact-form">
@@ -268,8 +355,10 @@
                 <option>General Pest Control</option>
                 <option>Tick &amp; Mosquito Bundle</option>
                 <option>Rodent Control</option>
+                <option>Commercial Building</option>
+                <option>New York City Building</option>
                 <option>Multiple Services</option>
-                <option>Not Sure — Need an Inspection</option>
+                <option>Not Sure, Need an Inspection</option>
               </select>
             </div>
             <div class="form-group">
@@ -277,6 +366,7 @@
               <textarea name="message" placeholder="Describe the issue or any questions you have..."></textarea>
             </div>
             <button type="submit" class="form-submit">Submit Request</button>
+            <p class="form-note">Submitting this form is a request for a quote, not a service agreement.</p>
           </form>
         </div>
       </div>
@@ -284,16 +374,14 @@
   </section>
 
   <!-- FOOTER -->
-  <footer>
-    <p><strong>Summit Pest Control</strong> &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
-    <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026 &mdash; <a href="privacy.html">Privacy Policy</a> &mdash; <a href="terms.html">Terms of Service</a></p>
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
   </footer>
 
-  <script>
-    const hamburger = document.getElementById('hamburger');
-    const navLinks  = document.getElementById('nav-links');
-    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Door-to-door sales reps and pest control technicians: talk to Summit Pest Control in the Hudson Valley about working with us." />
+  <title>Join the Team | Summit Pest Control</title>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://summitpestny.com/careers.html" />
+  <meta property="og:title" content="Join the Team | Summit Pest Control" />
+  <meta property="og:description" content="Door-to-door sales reps and pest control technicians: talk to Summit Pest Control in the Hudson Valley about working with us." />
+  <meta property="og:image" content="https://summitpestny.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="seasons.html">Seasons</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero"><div class="page-hero-bg" style="background-image:url('images/hudson-valley.jpg');"></div>
+    <h1>Join the Team</h1>
+    <p>Work directly with the owner of a local company.</p>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="two-cards">
+        <div class="link-card"><h3>Door-to-Door Sales</h3><p>Talk with homeowners in the Hudson Valley, explain what we do, and sign up new customers the honest way.</p></div>
+        <div class="link-card"><h3>Technicians</h3><p>Inspect homes and buildings, treat for pests, and look after the same customers through the year.</p></div>
+      </div>
+      <div class="narrow form-gap"><h2 class="section-title">Tell Us About Yourself</h2><p class="section-sub">Or call Christian at <a href="tel:8458533505">845-853-3505</a>.</p>
+      <form id="careers-form" action="https://formspree.io/f/xlgajzyr" method="POST" class="boxed-form">
+        <input type="hidden" name="_subject" value="Job interest" />
+        <div class="form-row"><div class="form-group"><label for="name">Name</label><input id="name" type="text" name="name" placeholder="" required /></div><div class="form-group"><label for="phone">Phone</label><input id="phone" type="tel" name="phone" placeholder="" required /></div></div><div class="form-group"><label for="email">Email</label><input id="email" type="email" name="email" placeholder="" /></div><div class="form-group"><label for="role">Interested In</label><select id="role" name="role" required><option value="" disabled selected>Select one...</option><option>Door-to-Door Sales</option><option>Technician</option><option>Either</option></select></div><div class="form-group"><label for="message">Your Experience</label><textarea id="message" name="message"></textarea></div>
+        <button type="submit" class="form-submit">Send</button>
+        <p class="form-note">Sending this form is not a job offer or a formal application.</p>
+      </form></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
