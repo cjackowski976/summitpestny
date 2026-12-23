@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pest control for co-ops, condos, rental and commercial buildings in Manhattan. Mice, rats and roaches. Talk to the owner. Call 845-853-3505." />
+  <title>Manhattan Pest Control for Buildings | Summit Pest Control</title>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://summitpestny.com/manhattan.html" />
+  <meta property="og:title" content="Manhattan Pest Control for Buildings | Summit Pest Control" />
+  <meta property="og:description" content="Pest control for co-ops, condos, rental and commercial buildings in Manhattan. Mice, rats and roaches. Talk to the owner. Call 845-853-3505." />
+  <meta property="og:image" content="https://summitpestny.com/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="commercial.html">Commercial</a></li>
+      <li><a href="manhattan.html" class="active">Manhattan</a></li>
+      <li><a href="seasons.html">Seasons</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero"><div class="page-hero-bg" style="background-image:url('images/hudson-valley.jpg');"></div>
+    <h1>Manhattan Pest Control</h1>
+    <p>Scheduled service for co-ops, condos, rentals and commercial buildings. Deal directly with Christian, the owner.</p>
+    <div class="hero-btns page-btns"><a href="#walkthrough" class="btn btn-primary">Request a Building Walkthrough</a><a href="tel:8458533505" class="btn btn-outline">845-853-3505</a></div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="man-grid">
+        <div>
+          <h2 class="section-title">What We Take Care Of</h2>
+          <p class="body-text">Mice, rats and roaches, on a regular schedule. In a city building, one untreated trash room or riser can keep a whole line of apartments supplied, so we look at the building and not just the unit that called.</p>
+          <ul class="man-list on-light">
+            <li>Common areas and hallways</li><li>Basements and boiler rooms</li><li>Trash rooms and compactor areas</li><li>Individual units</li><li>Access worked out with your super</li>
+          </ul>
+        </div>
+        <div class="law-box white-box">
+          <h3>Local Law 55</h3>
+          <p>New York City requires owners of residential buildings with three or more units to inspect apartments and common areas for pests at least once a year, and to use integrated pest management when they find a problem.</p>
+          <p>We can help with the pest control side of that.</p>
+          <a href="https://www.nyc.gov/site/hpd/services-and-information/indoor-allergen-hazards-mold-and-pests.page" target="_blank" rel="noopener">Read the city's rules</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="manhattan-bg">
+    <div class="container">
+      <h2 class="section-title light">How It Works</h2>
+      <div class="steps four">
+        <div class="step"><h3>Walk the building</h3><p>We go through it with you or your super, top to bottom.</p></div>
+        <div class="step"><h3>Written quote</h3><p>You see what we would do, how often, and what it costs.</p></div>
+        <div class="step"><h3>Set schedule</h3><p>Regular service days that your staff and residents can plan around.</p></div>
+        <div class="step"><h3>Follow-up</h3><p>We check on trouble spots and tell you what we are seeing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="walkthrough">
+    <div class="container narrow">
+      <h2 class="section-title">Request a Building Walkthrough</h2>
+      <p class="section-sub">Tell us about the building, or call Christian at <a href="tel:8458533505">845-853-3505</a>.</p>
+      <form id="commercial-form" action="https://formspree.io/f/xlgajzyr" method="POST" class="boxed-form">
+        <input type="hidden" name="_subject" value="Manhattan building walkthrough request" />
+        <div class="form-row"><div class="form-group"><label for="name">Name</label><input id="name" type="text" name="name" placeholder="" required /></div><div class="form-group"><label for="company">Company</label><input id="company" type="text" name="company" placeholder="" /></div></div><div class="form-group"><label for="address">Building Address</label><input id="address" type="text" name="address" placeholder="" required /></div><div class="form-row"><div class="form-group"><label for="units">Number of Units</label><input id="units" type="number" name="units" placeholder="" /></div><div class="form-group"><label for="phone">Phone</label><input id="phone" type="tel" name="phone" placeholder="" required /></div></div><div class="form-group"><label for="email">Email</label><input id="email" type="email" name="email" placeholder="" /></div><div class="form-group"><label for="message">Message</label><textarea id="message" name="message"></textarea></div>
+        <button type="submit" class="form-submit">Request a Building Walkthrough</button>
+        <p class="form-note">Submitting this form is a request for a quote, not a service agreement.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p><strong>Summit Pest Control</strong></p>
+    <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
+    <p>Serving the Hudson Valley and New York City</p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="manhattan.html">Manhattan</a><a href="send-photos.html">Send Us a Photo</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 Summit Pest Control</p>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

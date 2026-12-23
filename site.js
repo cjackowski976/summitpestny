@@ -50,6 +50,42 @@ if (tabs.length) {
   show(tabs[m === 11 || m < 2 ? 0 : m < 5 ? 1 : m < 8 ? 2 : 3]);
 }
 
+// Shrink photos before upload so three fit under the 8 MB limit
+document.querySelectorAll('#photo-form input[type=file]').forEach(function (input) {
+  input.addEventListener('change', async function () {
+    var f = input.files[0];
+    if (!f || f.size < 1500000) return;
+    var btn = document.querySelector('#photo-form .form-submit');
+    btn.disabled = true;
+    try {
+      var img = await createImageBitmap(f);
+      var k = Math.min(1, 1800 / Math.max(img.width, img.height));
+      var c = document.createElement('canvas');
+      c.width = Math.round(img.width * k);
+      c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      var blob = await new Promise(function (ok) { c.toBlob(ok, 'image/jpeg', 0.85); });
+      var dt = new DataTransfer();
+      dt.items.add(new File([blob], f.name.replace(/\.[^.]*$/, '') + '.jpg', { type: 'image/jpeg' }));
+      input.files = dt.files;
+    } catch (e) { /* keep the original photo */ }
+    btn.disabled = false;
+  });
+});
+var photoForm = document.getElementById('photo-form');
+if (photoForm) photoForm.addEventListener('submit', function (e) {
+  var total = 0;
+  photoForm.querySelectorAll('input[type=file]').forEach(function (i) { if (i.files[0]) total += i.files[0].size; });
+  var note = document.getElementById('photo-note');
+  if (total > 7500000) {
+    e.preventDefault();
+    note.textContent = 'Those photos are too large. Please send fewer, or call 845-853-3505.';
+    return;
+  }
+  note.textContent = 'Sending your photos. This can take a few seconds.';
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'photo' });
+});
+
 // Analytics for the commercial and careers forms
 document.addEventListener('submit', function (e) {
   if (typeof gtag !== 'function') return;

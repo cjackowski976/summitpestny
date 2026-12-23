@@ -798,6 +798,8 @@ a.link-card:hover { border-color: var(--green-light); }
 .plan-note { margin-top: 1.8rem; color: var(--muted); font-size: 0.93rem; line-height: 1.8; }
 .plan-note strong { color: var(--green); }
 
+.plan-when { font-size: 0.8rem; font-weight: 600; color: var(--green-light); margin-bottom: 0.4rem; }
+
 /* Green strip */
 .season-strip { background: var(--green-mid); padding: 3rem 2rem; }
 .season-strip-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
@@ -853,7 +855,13 @@ a.link-card:hover { border-color: var(--green-light); }
 .site-footer a { color: rgba(255,255,255,0.75); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.6rem; padding: 0.7rem 0; }
 
-@media (max-width: 1140px) {
+.on-light li { color: var(--text); border-color: var(--border); }
+.on-light { margin-top: 1.5rem; }
+.white-box { background: var(--white); border: 1px solid var(--border); }
+.contact-form-wrap .card-link { display: inline; }
+.nav-links { gap: 1.9rem; }
+
+@media (max-width: 1240px) {
   .hamburger { display: flex; }
   .nav-links { display: none; position: absolute; top: 76px; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 1.5rem 2rem; gap: 1.4rem; border-bottom: 1px solid var(--border); box-shadow: 0 8px 20px rgba(0,0,0,0.08); align-items: flex-start; }
   .nav-links.open { display: flex; }
