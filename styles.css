@@ -874,12 +874,48 @@ a.link-card:hover { border-color: var(--green-light); }
 .service-content .got-line, .got-line { color: #b8441f; font: 700 1.15rem 'Playfair Display', Georgia, serif; margin-bottom: 0.3rem; }
 @media (max-width: 900px) { .hero-inner { grid-template-columns: 1fr; gap: 2rem; } .hero { padding: 3rem 1.3rem; } .hero-pests { margin-left: auto; margin-right: auto; } .hero-pests a { padding: 13px 8px; font-size: 0.92rem; } }
 
-/* Call button that stays on screen */
-.call-bar { position: fixed; right: 20px; bottom: 20px; z-index: 90; }
-.call-bar a { display: block; font-weight: 700; text-align: center; border-radius: 4px; }
-.call-now { background: #b8441f; color: #fff; padding: 16px 24px; box-shadow: 0 4px 18px rgba(0,0,0,0.3); }
-.call-now:hover { background: #9c3816; }
-.call-photo { display: none !important; }
+/* Call and visit buttons that stay on screen */
+.call-bar { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: flex; box-shadow: 0 4px 18px rgba(0,0,0,0.3); border-radius: 5px; overflow: hidden; }
+.call-bar a { font-weight: 700; text-align: center; padding: 17px 24px; color: #fff; }
+.call-now { background: var(--green); } .call-now:hover { background: var(--green-mid); }
+.call-text { background: #fff; color: var(--green) !important; }
+.t-label { font-weight: 600; margin-bottom: 0.4rem; }
+.text-preview { background: #e8f1ea; border-radius: 14px; padding: 1rem 1.2rem; margin-bottom: 1.3rem; }
+.text-send { display: block; text-align: center; }
+#text-form { margin-bottom: 2rem; }
+.call-visit, .btn-orange, .form-submit.orange { background: #c24e08; color: #fff; }
+.call-visit:hover, .btn-orange:hover, .form-submit.orange:hover { background: #a03f05; }
+.nav-orange { background: #c24e08 !important; } .nav-orange:hover { background: #a03f05 !important; }
+.big-call { font-size: 1.25rem; margin-bottom: 1.6rem; }
+.big-call a { color: var(--green); font-weight: 700; text-decoration: underline; white-space: nowrap; }
+
+/* Easier to read */
+:root { --muted: #45453f; }
+body { font-size: 1.06rem; }
+p, li, .section-sub, .service-content p, .legal-inner p, .legal-inner ul li, .about-main p, .value-card p, .link-card p, .step p, .plan-card li, .faq p, .review-text, .season-lead, .season-cols li, .about-text p, .contact-info > p, .contact-sidebar > p, .contact-form > p, .contact-form-wrap > p, .service-card p, .why-card p, .hero p, .page-hero p, .cta-bar p { font-weight: 400 !important; }
+.service-content p, .about-main p, .about-text p, .legal-inner p, .legal-inner ul li, .link-card p, .step p, .plan-card li, .faq p, .review-text, .season-cols li, .service-card p, .why-card p, .value-card p, .plan-note, .law-box p, .contact-form > p, .contact-form-wrap > p, .service-content ul li, .about-list li { font-size: 1.06rem; }
+.section-sub { font-size: 1.12rem; max-width: 640px; }
+.why-card p, .page-hero p, .cta-bar p { color: rgba(255,255,255,0.92) !important; }
+.form-group label { font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--text); }
+.form-group input, .form-group select, .form-group textarea { font-size: 1.1rem !important; padding: 15px 14px; border-color: #8d8a83; }
+.form-note { font-size: 0.95rem; }
+.btn, .form-submit { font-size: 1rem; letter-spacing: 0.02em; text-transform: none; padding: 17px 30px; }
+.trust-item { font-size: 0.95rem; letter-spacing: 0; text-transform: none; }
+.section-label, .review-tag, .plan-when { font-size: 0.9rem; letter-spacing: 0.04em; text-transform: none; }
+.contact-detail strong, .info-card strong { font-size: 0.95rem; letter-spacing: 0; text-transform: none; color: inherit; }
+.contact-detail strong { color: rgba(255,255,255,0.75); }
+.contact-detail span, .info-card span { font-size: 1.1rem; }
+.service-num, .svc-num, .value-num, .why-card .num { display: none; }
+.nav-links { gap: 1.5rem; }
+.nav-logo { flex-shrink: 0; }
+.nav-links a { font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--text); white-space: nowrap; }
+.hamburger { align-items: center; padding: 8px; min-width: 48px; }
+.hamburger b { font: 600 0.85rem 'Inter', sans-serif; color: var(--green); }
+.site-footer { font-size: 1rem; padding-bottom: 6.5rem; color: rgba(255,255,255,0.8); }
+.site-footer a { color: #fff; }
+.fine-print { font-size: 0.9rem; max-width: 760px; margin-left: auto !important; margin-right: auto !important; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #f0a040; outline-offset: 2px; }
+.review-more { font-size: 1rem; }
 #reviews { scroll-margin-top: 76px; }
 .form-group input, .form-group select, .form-group textarea { font-size: 1rem; font-weight: 400; }
 .contact-form .card-link { display: inline; }
@@ -898,7 +934,7 @@ a.link-card:hover { border-color: var(--green-light); }
 .contact-form-wrap .card-link { display: inline; }
 .nav-links { gap: 1.9rem; }
 
-@media (max-width: 1240px) {
+@media (max-width: 1290px) {
   .hamburger { display: flex; }
   .nav-links { display: none; position: absolute; top: 76px; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 1.5rem 2rem; gap: 1.4rem; border-bottom: 1px solid var(--border); box-shadow: 0 8px 20px rgba(0,0,0,0.08); align-items: flex-start; }
   .nav-links.open { display: flex; }
@@ -908,10 +944,8 @@ a.link-card:hover { border-color: var(--green-light); }
   .season-strip-inner { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 768px) {
-  .call-bar { left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1.6fr 1fr; padding-bottom: env(safe-area-inset-bottom); background: #b8441f; box-shadow: 0 -3px 14px rgba(0,0,0,0.25); }
-  .call-bar a { border-radius: 0; padding: 17px 8px; }
-  .call-now { box-shadow: none; }
-  .call-photo { display: block !important; background: var(--green); color: #fff; }
+  .call-bar { left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1fr 2fr; border-radius: 0; padding-bottom: env(safe-area-inset-bottom); background: #c24e08; }
+  .call-bar a { padding: 19px 8px; font-size: 1.1rem; }
   .site-footer { padding-bottom: 6rem; }
   .area-counties.three { grid-template-columns: 1fr 1fr; }
   .season-cols { grid-template-columns: 1fr; gap: 1.5rem; }

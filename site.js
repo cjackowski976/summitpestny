@@ -86,6 +86,27 @@ if (photoForm) photoForm.addEventListener('submit', function (e) {
   if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'photo' });
 });
 
+// Builds the customer's text message from the choices they make
+var textForm = document.getElementById('text-form');
+if (textForm) {
+  var val = function (id) { return document.getElementById(id).value.trim(); };
+  var build = function () {
+    var msg = 'Hi Summit, ' + (val('t-name') ? 'this is ' + val('t-name') + '. ' : '') +
+      'What I am seeing: ' + val('t-what').toLowerCase().replace(/^i am/, 'I am') + '. ' +
+      'Where: ' + val('t-where').toLowerCase().replace(' i ', ' I ') + '. ' +
+      'I need: ' + val('t-help').toLowerCase() + '.' +
+      (val('t-town') ? ' My address or town: ' + val('t-town') + '.' : '');
+    document.getElementById('text-preview').textContent = msg;
+    document.getElementById('text-send').href = 'sms:+18458533505?&body=' + encodeURIComponent(msg);
+  };
+  textForm.addEventListener('input', build);
+  textForm.addEventListener('submit', function (e) { e.preventDefault(); });
+  build();
+}
+document.addEventListener('click', function (e) {
+  if (typeof gtag === 'function' && e.target.closest && e.target.closest('#text-send')) gtag('event', 'text_click');
+});
+
 // Analytics for the commercial and careers forms
 document.addEventListener('submit', function (e) {
   if (typeof gtag !== 'function') return;

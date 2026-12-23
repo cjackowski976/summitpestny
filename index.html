@@ -43,10 +43,9 @@
       <img src="images/logo-header.png" alt="Summit Pest Control" class="brand-logo" />
     </a>
     <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-      <span></span><span></span><span></span>
+      <span></span><span></span><span></span><b>Menu</b>
     </button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="commercial.html">Commercial</a></li>
       <li><a href="manhattan.html">Manhattan</a></li>
@@ -54,6 +53,7 @@
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+      <li><a href="schedule.html" class="nav-cta nav-orange">Free Visit</a></li>
     </ul>
   </nav>
 
@@ -77,8 +77,9 @@
     </div>
     <aside class="hero-card">
       <h2>Free Inspection and Quote</h2>
-      <p>Tell us what you are seeing. We will call you back within 24 hours.</p>
-      <a href="contact.html" class="btn btn-dark">Get My Free Quote</a>
+      <p>Tell us what you are seeing. We usually call back within one business day.</p>
+      <a href="schedule.html" class="btn btn-orange">Schedule a Free Visit</a>
+      <a href="text-us.html" class="hero-card-link">Or send us a text</a>
       <a href="send-photos.html" class="hero-card-link">Not sure what it is? Send a photo</a>
     </aside>
     </div>
@@ -90,7 +91,7 @@
     <div class="trust-item">Locally Owned</div>
     <div class="trust-item">Flexible Scheduling</div>
     <div class="trust-item">Targeted Treatments</div>
-    <div class="trust-item">Free Re-Service Between Visits</div>
+    <div class="trust-item">Free Re-Service on Plans*</div>
   </div>
 
   <!-- SERVICES -->
@@ -132,6 +133,20 @@
           </div>
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="white-bg">
+    <div class="container">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Three Easy Steps</h2>
+      <div class="steps">
+        <div class="step"><h3>1. Call or schedule</h3><p>Tell us what you are seeing and pick a day that works for you.</p></div>
+        <div class="step"><h3>2. We take a look</h3><p>We inspect for free, explain what we found, and give you a price before any work starts.</p></div>
+        <div class="step"><h3>3. We treat and follow up</h3><p>We treat the problem. On a service plan, we keep coming back through the year.</p></div>
+      </div>
+      <div class="center-btn"><a href="schedule.html" class="btn btn-orange">Schedule a Free Visit</a></div>
     </div>
   </section>
 
@@ -231,7 +246,7 @@
     <div class="container">
       <div class="section-label" style="color:rgba(255,255,255,0.35)">Why Summit</div>
       <h2 class="section-title light">How We Work</h2>
-      <p class="section-sub light">We are a locally owned company. When you call, you get the owner.</p>
+      <p class="section-sub light">We are a locally owned company. You can talk directly to the owner.</p>
 
       <div class="why-grid">
         <div class="why-card">
@@ -242,7 +257,7 @@
         <div class="why-card">
           <div class="num">02</div>
           <h3>Clear Pricing</h3>
-          <p>You get a clear quote before any work starts. No hidden fees.</p>
+          <p>You get a quote before any work starts, so you know the price first.</p>
         </div>
         <div class="why-card">
           <div class="num">03</div>
@@ -273,7 +288,7 @@
           <p>Summit Pest Control is a local company based in Clinton Corners, New York. We work for homeowners and businesses across the Hudson Valley and for buildings in New York City.</p>
           <p>We are not a franchise. Customers talk directly to the owner.</p>
           <ul class="about-list">
-            <li>Licensed and fully insured</li>
+            <li>Licensed and insured</li>
             <li>Hudson Valley and New York City</li>
             <li>Residential and commercial services</li>
             <li>Flexible scheduling available</li>
@@ -336,7 +351,7 @@
         </div>
         <div class="contact-form">
           <h3>Request a Free Quote</h3>
-          <p>We will call you back within 24 hours. In a hurry? <a href="tel:8458533505" class="card-link">Call now</a></p>
+          <p>We usually call back within one business day. In a hurry? <a href="tel:8458533505" class="card-link">Call now</a></p>
           <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST">
             <div class="form-row">
               <div class="form-group"><label for="q-name">Your Name</label><input id="q-name" type="text" name="name" autocomplete="name" required /></div>
@@ -355,7 +370,7 @@
               </select></div>
             <div class="form-group"><label for="q-message">Anything Else? (optional)</label><textarea id="q-message" name="message"></textarea></div>
             <button type="submit" class="form-submit">Submit Request</button>
-            <p class="form-note">Submitting this form is a request for a quote, not a service agreement.</p>
+            <p class="form-note">This is a request, not a service agreement. By sending it, you ask us to call or email you about your pest problem.</p>
           </form>
         </div>
       </div>
@@ -368,13 +383,15 @@
     <p><strong>Summit Pest Control</strong></p>
     <p>Clinton Corners, NY | <a href="tel:8458533505">845-853-3505</a></p>
     <p>Serving the Hudson Valley and New York City</p>
-    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="manhattan.html">Manhattan</a><a href="send-photos.html">Send Us a Photo</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p class="footer-links"><a href="commercial.html">Commercial</a><a href="manhattan.html">Manhattan</a><a href="schedule.html">Schedule a Free Visit</a><a href="text-us.html">Text Us</a><a href="send-photos.html">Send Us a Photo</a><a href="at-your-door.html">Did We Knock on Your Door?</a><a href="careers.html">Join the Team</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></p>
+    <p class="fine-print">*Free re-service applies to active service plans and the pests your plan covers. Same-day service depends on availability. Limits apply. See your service agreement for details.</p>
     <p>&copy; 2026 Summit Pest Control</p>
   </footer>
 
   <div class="call-bar">
-    <a href="tel:8458533505" class="call-now">Urgent? Call Now</a>
-    <a href="send-photos.html" class="call-photo">Send a Photo</a>
+    <a href="tel:8458533505" class="call-now">Call</a>
+    <a href="text-us.html" class="call-text">Text</a>
+    <a href="schedule.html" class="call-visit">Schedule a Visit</a>
   </div>
 
   <script src="site.js"></script>
