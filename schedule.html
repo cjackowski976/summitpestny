@@ -62,8 +62,9 @@
   <section>
     <div class="container narrow">
       <p class="big-call">Would you rather talk? <a href="tel:8458533505">Call 845-853-3505</a></p>
-      <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST" class="boxed-form">
-        <input type="hidden" name="_subject" value="Visit request from the website" />
+      <form id="quote-form" name="visit-request" action="/thank-you" method="POST" data-netlify="true" netlify-honeypot="website" class="boxed-form">
+        <input type="hidden" name="form-name" value="visit-request" />
+        <p hidden><label>Leave this empty <input name="website" /></label></p>
         <div class="form-row"><div class="form-group"><label for="name">Your Name</label><input id="name" type="text" name="name" placeholder="" autocomplete="name" required /></div><div class="form-group"><label for="phone">Phone Number</label><input id="phone" type="tel" name="phone" placeholder="" autocomplete="tel" required /></div></div><div class="form-group"><label for="address">Address</label><input id="address" type="text" name="address" placeholder="" autocomplete="street-address" required /></div><div class="form-row">
         <div class="form-group"><label for="day">Best Day</label><select id="day" name="best_day"><option>Any day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></div>
         <div class="form-group"><label for="time">Best Time</label><select id="time" name="best_time"><option>Any time</option><option>Morning</option><option>Afternoon</option></select></div></div>

@@ -178,7 +178,9 @@
           Thank you. We received your request and will be in touch.
         </div>
 
-        <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST">
+        <form id="quote-form" name="quote-contact" action="/thank-you" method="POST" data-netlify="true" netlify-honeypot="website">
+        <input type="hidden" name="form-name" value="quote-contact" />
+        <p hidden><label>Leave this empty <input name="website" /></label></p>
             <div class="form-row">
               <div class="form-group"><label for="q-name">Your Name</label><input id="q-name" type="text" name="name" autocomplete="name" required /></div>
               <div class="form-group"><label for="q-phone">Phone Number</label><input id="q-phone" type="tel" name="phone" autocomplete="tel" required /></div>

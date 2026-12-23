@@ -96,8 +96,9 @@
     <div class="container narrow">
       <h2 class="section-title">Request a Building Walkthrough</h2>
       <p class="section-sub">Tell us about the building, or call us at <a href="tel:8458533505">845-853-3505</a>.</p>
-      <form id="commercial-form" action="https://formspree.io/f/xlgajzyr" method="POST" class="boxed-form">
-        <input type="hidden" name="_subject" value="Manhattan building walkthrough request" />
+      <form id="commercial-form" name="manhattan-walkthrough" action="/thank-you" method="POST" data-netlify="true" netlify-honeypot="website" class="boxed-form">
+        <input type="hidden" name="form-name" value="manhattan-walkthrough" />
+        <p hidden><label>Leave this empty <input name="website" /></label></p>
         <div class="form-row"><div class="form-group"><label for="name">Name</label><input id="name" type="text" name="name" placeholder="" required /></div><div class="form-group"><label for="company">Company</label><input id="company" type="text" name="company" placeholder="" /></div></div><div class="form-group"><label for="address">Building Address</label><input id="address" type="text" name="address" placeholder="" required /></div><div class="form-row"><div class="form-group"><label for="units">Number of Units</label><input id="units" type="number" name="units" placeholder="" /></div><div class="form-group"><label for="phone">Phone</label><input id="phone" type="tel" name="phone" placeholder="" required /></div></div><div class="form-group"><label for="email">Email</label><input id="email" type="email" name="email" placeholder="" /></div><div class="form-group"><label for="message">Message</label><textarea id="message" name="message"></textarea></div>
         <button type="submit" class="form-submit">Request a Building Walkthrough</button>
         <p class="form-note">This is a request, not a service agreement. By sending it, you ask us to call or email you about your pest problem.</p>

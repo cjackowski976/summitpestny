@@ -350,7 +350,9 @@
         <div class="contact-form">
           <h3>Request a Free Quote</h3>
           <p>We usually call back within one business day. In a hurry? <a href="tel:8458533505" class="card-link">Call now</a></p>
-          <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST">
+          <form id="quote-form" name="quote-home" action="/thank-you" method="POST" data-netlify="true" netlify-honeypot="website">
+        <input type="hidden" name="form-name" value="quote-home" />
+        <p hidden><label>Leave this empty <input name="website" /></label></p>
             <div class="form-row">
               <div class="form-group"><label for="q-name">Your Name</label><input id="q-name" type="text" name="name" autocomplete="name" required /></div>
               <div class="form-group"><label for="q-phone">Phone Number</label><input id="q-phone" type="tel" name="phone" autocomplete="tel" required /></div>
