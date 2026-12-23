@@ -871,21 +871,14 @@ a.link-card:hover { border-color: var(--green-light); }
 .hero .hero-card p { color: var(--muted); font-size: 1rem; line-height: 1.6; margin: 0 0 1.4rem; }
 .hero-card .btn { display: block; text-align: center; }
 .hero-card-link { display: block; margin-top: 1rem; text-align: center; color: var(--green); font-weight: 500; text-decoration: underline; }
-.service-content .got-line, .got-line { color: #b8441f; font: 700 1.15rem 'Playfair Display', Georgia, serif; margin-bottom: 0.3rem; }
 @media (max-width: 900px) { .hero-inner { grid-template-columns: 1fr; gap: 2rem; } .hero { padding: 3rem 1.3rem; } .hero-pests { margin-left: auto; margin-right: auto; } .hero-pests a { padding: 13px 8px; font-size: 0.92rem; } }
 
-/* Call and visit buttons that stay on screen */
-.call-bar { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: flex; box-shadow: 0 4px 18px rgba(0,0,0,0.3); border-radius: 5px; overflow: hidden; }
-.call-bar a { font-weight: 700; text-align: center; padding: 17px 24px; color: #fff; }
-.call-now { background: var(--green); } .call-now:hover { background: var(--green-mid); }
-.call-text { background: #fff; color: var(--green) !important; }
+/* Emergency text button, phones only */
+.emergency { display: none; }
 .t-label { font-weight: 600; margin-bottom: 0.4rem; }
 .text-preview { background: #e8f1ea; border-radius: 14px; padding: 1rem 1.2rem; margin-bottom: 1.3rem; }
 .text-send { display: block; text-align: center; }
 #text-form { margin-bottom: 2rem; }
-.call-visit, .btn-orange, .form-submit.orange { background: #c24e08; color: #fff; }
-.call-visit:hover, .btn-orange:hover, .form-submit.orange:hover { background: #a03f05; }
-.nav-orange { background: #c24e08 !important; } .nav-orange:hover { background: #a03f05 !important; }
 .big-call { font-size: 1.25rem; margin-bottom: 1.6rem; }
 .big-call a { color: var(--green); font-weight: 700; text-decoration: underline; white-space: nowrap; }
 
@@ -911,10 +904,10 @@ p, li, .section-sub, .service-content p, .legal-inner p, .legal-inner ul li, .ab
 .nav-links a { font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--text); white-space: nowrap; }
 .hamburger { align-items: center; padding: 8px; min-width: 48px; }
 .hamburger b { font: 600 0.85rem 'Inter', sans-serif; color: var(--green); }
-.site-footer { font-size: 1rem; padding-bottom: 6.5rem; color: rgba(255,255,255,0.8); }
+.site-footer { font-size: 1rem; color: rgba(255,255,255,0.8); }
 .site-footer a { color: #fff; }
 .fine-print { font-size: 0.9rem; max-width: 760px; margin-left: auto !important; margin-right: auto !important; }
-a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #f0a040; outline-offset: 2px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--green-light); outline-offset: 2px; }
 .review-more { font-size: 1rem; }
 #reviews { scroll-margin-top: 76px; }
 .form-group input, .form-group select, .form-group textarea { font-size: 1rem; font-weight: 400; }
@@ -944,8 +937,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .season-strip-inner { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 768px) {
-  .call-bar { left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1fr 2fr; border-radius: 0; padding-bottom: env(safe-area-inset-bottom); background: #c24e08; }
-  .call-bar a { padding: 19px 8px; font-size: 1.1rem; }
+  .emergency { display: block; position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 90; background: var(--green); color: #fff; font-weight: 600; font-size: 1rem; padding: 13px 20px; border-radius: 30px; border: 2px solid #fff; box-shadow: 0 3px 12px rgba(0,0,0,0.3); }
   .site-footer { padding-bottom: 6rem; }
   .area-counties.three { grid-template-columns: 1fr 1fr; }
   .season-cols { grid-template-columns: 1fr; gap: 1.5rem; }

@@ -104,7 +104,7 @@ if (textForm) {
   build();
 }
 document.addEventListener('click', function (e) {
-  if (typeof gtag === 'function' && e.target.closest && e.target.closest('#text-send')) gtag('event', 'text_click');
+  if (typeof gtag === 'function' && e.target.closest && e.target.closest('a[href^="sms:"]')) gtag('event', 'text_click');
 });
 
 // Analytics for the commercial and careers forms
