@@ -887,6 +887,8 @@ a.link-card:hover { border-color: var(--green-light); }
 /* Footer */
 .site-footer { color: rgba(255,255,255,0.6); }
 .site-footer p { margin-top: 6px; }
+.cta-bar + .site-footer .footer-tag, .contact-bg + .site-footer .footer-tag, .season-strip + .site-footer .footer-tag { display: none; }
+.site-footer .footer-tag { font: 700 1.5rem 'Playfair Display', Georgia, serif; color: #fff; margin-bottom: 0.8rem; }
 .site-footer a { color: rgba(255,255,255,0.75); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.6rem; padding: 0.7rem 0; }
 

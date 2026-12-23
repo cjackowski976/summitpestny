@@ -86,13 +86,6 @@ if (photoForm) photoForm.addEventListener('submit', function (e) {
   if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'photo' });
 });
 
-// Opening line follows the season
-var got = document.getElementById('got');
-if (got) {
-  var mo = new Date().getMonth();
-  got.textContent = mo >= 2 && mo < 5 ? 'Got Ants?' : mo >= 5 && mo < 8 ? 'Got Ticks?' : mo === 8 ? 'Got Yellowjackets?' : 'Got Mice?';
-}
-
 // Analytics for the commercial and careers forms
 document.addEventListener('submit', function (e) {
   if (typeof gtag !== 'function') return;
