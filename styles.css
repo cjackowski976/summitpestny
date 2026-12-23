@@ -54,6 +54,12 @@ nav {
   line-height: 1.2;
 }
 
+.nav-logo .brand-logo {
+  height: 54px;
+  width: auto;
+  display: block;
+}
+
 .nav-logo .brand-name {
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.25rem;
