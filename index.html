@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Summit Pest Control — Premier Property Protection in the Hudson Valley. Expert pest, tick, mosquito, and rodent control. Call 845-853-3505." />
+  <meta name="description" content="Summit Pest Control — Local pest control in the Hudson Valley. Expert pest, tick, mosquito, and rodent control. Call 845-853-3505." />
   <title>Summit Pest Control | Hudson Valley, NY</title>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -19,6 +19,20 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <meta name="google-site-verification" content="us0Dy8vO8ZDx8EWwNXMGFVhIiITzk9P9Jp2uHN3XEBw" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
 </head>
 <body>
 
@@ -228,7 +242,6 @@
         <div class="contact-form">
           <h3>Request a Free Quote</h3>
           <p>We'll respond within 24 hours.</p>
-          <div class="success-msg" id="success-msg">Thank you — we'll be in touch within 24 hours.</div>
           <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST">
             <div class="form-row">
               <div class="form-group">
@@ -272,7 +285,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <p><strong>Summit Pest Control</strong> &mdash; Premier Property Protection &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
+    <p><strong>Summit Pest Control</strong> &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
     <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026 &mdash; <a href="privacy.html">Privacy Policy</a> &mdash; <a href="terms.html">Terms of Service</a></p>
   </footer>
 
@@ -281,12 +294,6 @@
     const navLinks  = document.getElementById('nav-links');
     hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
 
-    document.getElementById('quote-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-      document.getElementById('success-msg').style.display = 'block';
-      this.reset();
-      setTimeout(() => document.getElementById('success-msg').style.display = 'none', 5000);
-    });
   </script>
 </body>
 </html>

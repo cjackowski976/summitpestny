@@ -101,6 +101,20 @@
     .cta-bar p  { color: rgba(255,255,255,0.5); margin-bottom: 2rem; font-weight: 300; }
     .cta-btns   { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
   </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
 </head>
 <body>
 
@@ -139,7 +153,7 @@
       <div class="divider"></div>
 
       <h2>Our Mission</h2>
-      <p>Our mission is to provide premier property protection to every customer we serve. That means arriving on time, performing thorough work, and standing behind the results. When pests return between scheduled treatments, so do we — at no additional charge.</p>
+      <p>Our mission is to provide dependable pest control to every customer we serve. That means arriving on time, performing thorough work, and standing behind the results. When pests return between scheduled treatments, so do we — at no additional charge.</p>
       <p>We use products that are proven effective and applied responsibly — with your family, pets, and the surrounding environment always in mind.</p>
 
       <div class="divider"></div>
@@ -189,7 +203,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <p><strong>Summit Pest Control</strong> &mdash; Premier Property Protection &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
+    <p><strong>Summit Pest Control</strong> &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
     <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026 &mdash; <a href="privacy.html">Privacy Policy</a> &mdash; <a href="terms.html">Terms of Service</a></p>
   </footer>
 

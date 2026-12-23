@@ -21,6 +21,20 @@
     .legal-inner ul li { color: var(--muted); font-size: 0.95rem; line-height: 1.85; font-weight: 300; margin-bottom: 0.4rem; }
     .divider { width: 40px; height: 1.5px; background: var(--green); margin: 3rem 0; }
   </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-88JYYJZ023"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-88JYYJZ023');
+    document.addEventListener('click', function(e) {
+      if (e.target.closest && e.target.closest('a[href^="tel:"]')) gtag('event', 'phone_click');
+    });
+    document.addEventListener('submit', function(e) {
+      if (e.target.id === 'quote-form') gtag('event', 'generate_lead');
+    });
+  </script>
 </head>
 <body>
 
@@ -46,7 +60,7 @@
     <div class="legal-inner">
 
       <h1>Privacy Policy</h1>
-      <p class="last-updated">Last updated: April 2026</p>
+      <p class="last-updated">Last updated: December 2026</p>
 
       <p>Hudson Valley Pest Solutions LLC, doing business as Summit Property Solutions ("we," "us," or "our"), operates the website summitpestny.com. This Privacy Policy explains how we collect, use, and protect your personal information when you visit our website or contact us.</p>
 
@@ -61,7 +75,7 @@
         <li>Property address</li>
         <li>Service inquiries and messages</li>
       </ul>
-      <p>We do not automatically collect cookies, tracking data, or browsing information beyond what is standard for website hosting and form processing services.</p>
+      <p>We also use Google Analytics to see how visitors use our website, such as which pages are viewed and whether a visitor tapped our phone number or sent a quote request. Google Analytics uses cookies and collects information such as your device type and approximate location. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout">Google's opt-out browser add-on</a> or by blocking cookies in your browser.</p>
 
       <h2>How We Use Your Information</h2>
       <p>The information you provide is used solely to:</p>
@@ -78,7 +92,8 @@
         <li>Formspree (contact form processing)</li>
         <li>FieldRoutes (customer and scheduling management)</li>
       </ul>
-      <p>These providers are bound by confidentiality agreements and are not permitted to use your information for any other purpose.</p>
+      <p>Website usage information is also processed by Google through Google Analytics, under Google's own privacy policy.</p>
+      <p>Formspree and FieldRoutes are bound by confidentiality agreements and are not permitted to use your information for any other purpose.</p>
 
       <h2>Data Security</h2>
       <p>We take reasonable precautions to protect your personal information. However, no method of transmission over the internet is 100% secure. We cannot guarantee the absolute security of any information transmitted to us.</p>
@@ -105,7 +120,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <p><strong>Summit Pest Control</strong> &mdash; Premier Property Protection &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
+    <p><strong>Summit Pest Control</strong> &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
     <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026 &mdash; <a href="privacy.html">Privacy Policy</a> &mdash; <a href="terms.html">Terms of Service</a></p>
   </footer>
 
