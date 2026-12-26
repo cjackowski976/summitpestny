@@ -105,11 +105,13 @@ if (textForm) {
 }
 document.addEventListener('click', function (e) {
   if (typeof gtag === 'function' && e.target.closest && e.target.closest('a[href^="sms:"]')) gtag('event', 'text_click');
+  if (typeof gtag === 'function' && e.target.closest && e.target.closest('#text-send')) gtag('event', 'generate_lead', { form: 'text' });
 });
 
 // Analytics for the commercial and careers forms
 document.addEventListener('submit', function (e) {
   if (typeof gtag !== 'function') return;
   if (e.target.id === 'commercial-form') gtag('event', 'commercial_lead');
+  if (e.target.id === 'commercial-form') gtag('event', 'generate_lead', { form: 'building' });
   if (e.target.id === 'careers-form') gtag('event', 'careers_form');
 });
